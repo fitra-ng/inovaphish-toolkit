@@ -1,0 +1,7 @@
+text,label,channel,source_type
+"BCA: Akun anda akan diblokir hari ini juga. Segera verifikasi akun anda dan masukkan kode OTP di https://bit.ly/contoh-palsu",phishing,sms,synthetic-defanged
+"Selamat anda menang undian! Klaim hadiah gratis sekarang juga, unduh aplikasi di https://bit.ly/contoh-hadiah",phishing,chat,synthetic-defanged
+"Urgent: akun anda will be blocked. Please verify akun dan enter OTP sekarang juga, klik link https://s.id/contoh",phishing,chat,synthetic-defanged
+"Terima kasih, pembayaran tagihan bulan ini sudah kami terima. Detail transaksi dapat dilihat pada aplikasi resmi.",legitimate,sms,synthetic
+"Pengingat: jadwal kuliah Keamanan Siber besok dimulai pukul 08.00 di ruang laboratorium komputer.",legitimate,chat,synthetic
+"Info layanan: jam operasional kantor pada hari libur nasional mengikuti pengumuman resmi di situs institusi.",legitimate,email,synthetic
